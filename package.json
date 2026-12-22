@@ -1,0 +1,29 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Stateless serverless backend architecture tracking data-isolated school metrics",
+  "main": "server.js",
+  "scripts": {
+    "sync": "node syncDb.js",
+    "seed": "node seedUsers.js",
+    "seed-random": "node seedRandomData.js",
+
+    "start": "concurrently \"node server.js\" \"node workers/smsWorker.js\" \"node workers/emailWorker.js\"",
+
+    "start:api": "node server.js",
+    "worker:sms": "node workers/smsWorker.js",
+    "worker:email": "node workers/emailWorker.js",
+
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.19.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.2.0",
+    "mysql2": "^3.22.5",
+    "nodemailer": "^9.0.3",
+    "concurrently": "^9.2.1"
+  }
+}

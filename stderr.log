@@ -1,0 +1,365 @@
+SMS Balance Error: jwt malformed
+/home/kaziaro4t2a2/school/api/smsBalance.js:61
+    return res.status(500).json({
+               ^
+
+TypeError: res.status is not a function
+    at handler (/home/kaziaro4t2a2/school/api/smsBalance.js:61:16)
+    at Server.<anonymous> (/home/kaziaro4t2a2/school/server.js:209:12)
+    at Server.emit (node:events:529:35)
+    at parserOnIncoming (node:_http_server:1130:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:119:17)
+
+Node.js v18.20.8
+⚠️ No route matched: GET /school/api/sms/balance
+SMS Balance Error: jwt malformed
+/home/kaziaro4t2a2/school/api/smsBalance.js:61
+    return res.status(500).json({
+               ^
+
+TypeError: res.status is not a function
+    at handler (/home/kaziaro4t2a2/school/api/smsBalance.js:61:16)
+    at Server.<anonymous> (/home/kaziaro4t2a2/school/server.js:209:12)
+    at Server.emit (node:events:529:35)
+    at parserOnIncoming (node:_http_server:1130:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:119:17)
+
+Node.js v18.20.8
+SMS Balance Error: jwt malformed
+/home/kaziaro4t2a2/school/api/smsBalance.js:61
+    return res.status(500).json({
+               ^
+
+TypeError: res.status is not a function
+    at handler (/home/kaziaro4t2a2/school/api/smsBalance.js:61:16)
+    at Server.<anonymous> (/home/kaziaro4t2a2/school/server.js:209:12)
+    at Server.emit (node:events:529:35)
+    at parserOnIncoming (node:_http_server:1130:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:119:17)
+
+Node.js v18.20.8
+SMS Balance Error: jwt malformed
+/home/kaziaro4t2a2/school/api/smsBalance.js:61
+    return res.status(500).json({
+               ^
+
+TypeError: res.status is not a function
+    at handler (/home/kaziaro4t2a2/school/api/smsBalance.js:61:16)
+    at Server.<anonymous> (/home/kaziaro4t2a2/school/server.js:209:12)
+    at Server.emit (node:events:529:35)
+    at parserOnIncoming (node:_http_server:1130:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:119:17)
+
+Node.js v18.20.8
+❌ SMSPortal credentials missing
+❌ SMSPortal credentials missing
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: HEAD /school/api
+⚠️ No route matched: GET /school/api
+⚠️ No route matched: GET /school/api/sms/balance
+⚠️ No route matched: GET /school/api/smsBalance
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/balance
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/communications/monitor
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+⚠️ No route matched: GET /school/api/achievers
+lsnode: no request in 300 seconds, exit.
+
+❌ [DATABASE]: MySQL connection failed!
+   Message: connect ETIMEDOUT
+   Code   : ETIMEDOUT
+
+🚨 Full error object:
+Error: connect ETIMEDOUT
+    at PoolConnection._handleTimeoutError (/home/kaziaro4t2a2/nodevenv/school/18/lib/node_modules/mysql2/lib/base/connection.js:244:17)
+    at listOnTimeout (node:internal/timers:569:17)
+    at process.processTimers (node:internal/timers:512:7) {
+  errorno: 'ETIMEDOUT',
+  code: 'ETIMEDOUT',
+  syscall: 'connect',
+  fatal: true
+}
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
+lsnode: no request in 300 seconds, exit.
