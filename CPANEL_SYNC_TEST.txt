@@ -1,0 +1,5 @@
+cPanel ↔ GitHub synchronisation test
+
+Created from ChatGPT on 2026-12-22.
+
+If this file appears in cPanel after a Git pull, the clone and pull connection are working.
